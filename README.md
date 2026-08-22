@@ -13,6 +13,6 @@
 
 ## 사용법
 
-1. [최신 Release](https://github.com/killterm/Localization-VeritasTalesWitchOfTheDarkCastle/releases/latest) 다운로드
+1. [최신 Release](https://github.com/killterm/Localization-TheMessageFromDeepSpace/releases/latest) 다운로드
 2. 게임 설치 경로에 다운로드
 3. `install.bat` 실행
